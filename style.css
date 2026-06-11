@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff5f7;
+    color:#333;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:url("imagens/casal-bg.jpg") center center/cover;
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-conteudo{
+    z-index:2;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.botao{
+    display:inline-block;
+    background:#ff4d6d;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.botao:hover{
+    transform:scale(1.1);
+}
+
+/* SEÇÕES */
+
+.secao{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.secao h2{
+    margin-bottom:30px;
+    color:#d6336c;
+}
+
+/* TIMELINE */
+
+.timeline{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.evento{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.evento img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+/* GALERIA */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.galeria img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTADOR */
+
+.contador{
+    background:#ffe3ec;
+}
+
+#contador{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+/* CARTA */
+
+.carta{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* SURPRESA */
+
+.mensagem{
+    margin-top:20px;
+    display:none;
+    font-size:1.5rem;
+    color:#e63946;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#d6336c;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* CORAÇÕES */
+
+.coracoes::before{
+    content:"❤️ ❤️ ❤️ ❤️ ❤️";
+    position:fixed;
+    top:-20px;
+    width:100%;
+    text-align:center;
+    animation:cair 8s linear infinite;
+    opacity:.5;
+}
+
+@keyframes cair{
+
+    from{
+        transform:translateY(-100px);
+    }
+
+    to{
+        transform:translateY(120vh);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+}
